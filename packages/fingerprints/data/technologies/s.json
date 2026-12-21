@@ -894,6 +894,17 @@
     ],
     "website": "https://www.gosameday.com"
   },
+  "Samhub": {
+    "cats": [
+      36
+    ],
+    "description": "Samhub is a Swedish data/advertising platform whose collection runs on dep-x.com and brainnordic.com hosts.",
+    "icon": "Samhub.png",
+    "website": "https://samhub.io",
+    "xhr": [
+      "(?:\\.dep-x\\.com|\\.brainnordic\\.com)"
+    ]
+  },
   "Samsung Food": {
     "cats": [
       76
@@ -1497,7 +1508,7 @@
     "description": "Schedule Engine is a customer support solution built for contractors.",
     "icon": "Schedule Engine.svg",
     "scriptSrc": [
-      "webchat.scheduleengine.net"
+      "webchat\\.scheduleengine\\.net"
     ],
     "website": "https://www.scheduleengine.com/"
   },
@@ -1516,6 +1527,19 @@
       "www\\.ScheduleAnyone\\.com"
     ],
     "website": "https://www.scheduleanyone.com"
+  },
+  "Schedulicity": {
+    "cats": [
+      72
+    ],
+    "dom": [
+      "a[href*='schedulicity.com/scheduling/']"
+    ],
+    "icon": "Schedulicity.png",
+    "scripts": [
+      "api\\.schedulicity\\.com"
+    ],
+    "website": "https://www.schedulicity.com"
   },
   "Schema App": {
     "cats": [
@@ -1650,7 +1674,7 @@
       "Process.UserData": ""
     },
     "scriptSrc": [
-      "cdn.cxc.scorpion.direct"
+      "cdn\\.cxc\\.scorpion\\.direct"
     ],
     "website": "https://www.scorpion.co/"
   },
@@ -1658,6 +1682,9 @@
     "cats": [
       32,
       90,
+      29,
+      76,
+      52,
       5
     ],
     "description": "Scrapive is an on-site and WhatsApp marketing platform that provides sales and conversion optimization solutions for ecommerce websites.",
@@ -1999,6 +2026,21 @@
       "cdn\\.searchtap\\.io"
     ],
     "website": "https://searchtap.io"
+  },
+  "SearXNG": {
+    "cats": [
+      29
+    ],
+    "description": "SearXNG is a free, open-source metasearch engine that aggregates results from other search services without tracking its users.",
+    "icon": "SearXNG.svg",
+    "meta": {
+      "generator": "^searxng/([\\d.]+)\\;version:\\1"
+    },
+    "oss": true,
+    "scriptSrc": [
+      "/static/themes/[\\w-]+/sxng-core\\.min\\.js"
+    ],
+    "website": "https://docs.searxng.org"
   },
   "Seated": {
     "cats": [
@@ -3624,6 +3666,20 @@
     ],
     "website": "https://setrow.com"
   },
+  "Setupad": {
+    "cats": [
+      36
+    ],
+    "description": "Setupad is a header-bidding monetization platform; sites load its wrapper from stpd.cloud and bid via prebid.setupad.io.",
+    "icon": "Setupad.png",
+    "scriptSrc": [
+      "stpd\\.cloud/"
+    ],
+    "website": "https://setupad.com",
+    "xhr": [
+      "(?:\\.stpd\\.cloud|\\.setupad\\.(?:io|com|net))"
+    ]
+  },
   "SEUR": {
     "cats": [
       99
@@ -3659,6 +3715,26 @@
       "sevenrooms\\.\\w+/widget/embed\\.js"
     ],
     "website": "https://sevenrooms.com"
+  },
+  "Sevio": {
+    "cats": [
+      36
+    ],
+    "description": "Sevio is an ad platform; sites load its loader from cdn.adx.ws, declare sevioads placements and request adx.ws endpoints.",
+    "dom": [
+      "ins.sevioads"
+    ],
+    "icon": "Sevio.png",
+    "js": {
+      "sevioads": ""
+    },
+    "scriptSrc": [
+      "cdn\\.adx\\.ws/"
+    ],
+    "website": "https://sevio.com",
+    "xhr": [
+      "\\.adx\\.ws"
+    ]
   },
   "Sezzle": {
     "cats": [
@@ -3884,6 +3960,18 @@
     ],
     "saas": true,
     "website": "https://web.sharing.tw"
+  },
+  "Sharkey": {
+    "cats": [
+      2
+    ],
+    "description": "Sharkey is a free, open-source decentralised microblogging server, a fork of Misskey, that federates over ActivityPub.",
+    "dom": [
+      "link[href*='/static-assets/fonts/sharkey-icons/']"
+    ],
+    "icon": "Sharkey.png",
+    "oss": true,
+    "website": "https://joinsharkey.org"
   },
   "Sharpay": {
     "cats": [
@@ -4654,6 +4742,34 @@
     "saas": true,
     "website": "https://www.shopfactory.com"
   },
+  "ShopFast": {
+    "cats": [
+      6
+    ],
+    "description": "ShopFast is a hosted ecommerce platform for selling digital products, with customisable storefronts on shopfa.st subdomains or custom domains.",
+    "dom": [
+      "a.sf-powered[href^='https://shopfa.st/']",
+      "img[src^='https://media.shopfa.st/']",
+      "script#sf-skeletons[type='application/json']"
+    ],
+    "icon": "ShopFast.svg",
+    "meta": {
+      "sf:page-type": ""
+    },
+    "pricing": [
+      "freemium",
+      "low",
+      "recurring"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "/_sf/runtime\\.[\\da-f]{12}\\.js"
+    ],
+    "url": [
+      "^https?://[^/]+\\.shopfa\\.st/"
+    ],
+    "website": "https://shopfa.st"
+  },
   "Shopflo": {
     "cats": [
       41
@@ -4778,7 +4894,7 @@
   },
   "Shopify Buy Button": {
     "cats": [
-      100
+      6
     ],
     "description": "Shopify Buy Button is an app from Shopify which allows merchant to embed buy functionality for any product or collection into another website or blog.",
     "icon": "Shopify.svg",
@@ -4789,7 +4905,7 @@
       "freemium"
     ],
     "scriptSrc": [
-      "sdk\\. shopifycdn\\.com/buy-button/latest/"
+      "sdks\\.shopifycdn\\.com/buy-button/"
     ],
     "website": "https://apps.shopify.com/buy-button"
   },
@@ -8041,6 +8157,26 @@
     "saas": true,
     "website": "https://slack.com"
   },
+  "SLAED CMS": {
+    "cats": [
+      1
+    ],
+    "description": "SLAED CMS is a free and open-source content management system written in PHP.",
+    "icon": "SLAED CMS.svg",
+    "implies": [
+      "PHP"
+    ],
+    "meta": {
+      "generator": "^(?:SLAED CMS(?: ([\\d.]+))?|Open SLAED)\\;version:\\1",
+      "sl-token": ""
+    },
+    "oss": true,
+    "text": [
+      "Powered by Open SLAED",
+      "Powered by SLAED CMS"
+    ],
+    "website": "https://slaed.net"
+  },
   "Slapform": {
     "cats": [
       110
@@ -8286,6 +8422,9 @@
       }
     },
     "icon": "Slim-SEO.svg",
+    "requires": [
+      "WordPress"
+    ],
     "website": "https://wpslimseo.com"
   },
   "Slimbox": {
@@ -8549,6 +8688,16 @@
       "\\.?smct\\.(?:io|co)/"
     ],
     "website": "https://smarterclick.com"
+  },
+  "SmartFrame": {
+    "cats": [
+      95
+    ],
+    "html": [
+      "<link rel=\"dns-prefetch\" href=\"//static\\.smartframe\\.io\""
+    ],
+    "icon": "SmartFrame.png",
+    "website": "https://smartframe.io"
   },
   "SmartFront": {
     "cats": [
@@ -9389,7 +9538,7 @@
       "d1fc8wv8zag5ca\\.cloudfront\\.net/.+/sp\\.js",
       "cdn\\.jsdelivr\\.net/gh/snowplow/sp-js-assets@(?:.+)/sp\\.js",
       "cdnjs\\.cloudflare\\.com/ajax/libs/snowplow/(?:.+)/sp.*\\.js",
-      "unpkg.com/@snowplow/javascript-tracker@(?:.+)/dist/sp.*\\.js",
+      "unpkg\\.com/@snowplow/javascript-tracker@(?:.+)/dist/sp.*\\.js",
       "cdn\\.jsdelivr\\.net/npm/@snowplow/javascript-tracker@(?:.+)/dist/sp\\.js"
     ],
     "website": "https://snowplowanalytics.com"
@@ -9474,6 +9623,21 @@
       "\\.meetsoci\\.com"
     ],
     "website": "https://www.soci.ai"
+  },
+  "SociableKIT": {
+    "cats": [
+      5
+    ],
+    "description": "Sociable kit",
+    "html": [
+      "<iframe[^>]*src=[^>]*widgets\\.sociablekit\\.com",
+      "<img[^>]*src=[^>]*images\\.sociablekit\\.com"
+    ],
+    "icon": "SociableKIT.png",
+    "scriptSrc": [
+      "widgets\\.sociablekit\\.com"
+    ],
+    "website": "https://www.sociablekit.com/"
   },
   "Social Pinpoint": {
     "cats": [
@@ -10038,6 +10202,39 @@
     "saas": true,
     "website": "https://www.solvemate.com"
   },
+  "Solvexo": {
+    "cats": [
+      6
+    ],
+    "description": "Solvexo is an all-in-one commerce platform for online stores, point of sale, digital products and services.",
+    "headers": {
+      "x-solvexo-platform": "",
+      "x-solvexo-store": "",
+      "x-powered-by": "^Solvexo$"
+    },
+    "meta": {
+      "generator": "^Solvexo$",
+      "solvexo-shop-id": ""
+    },
+    "js": {
+      "Solvexo": "",
+      "Solvexo.platform": "^Solvexo$",
+      "Solvexo.shop": ""
+    },
+    "scriptSrc": [
+      "/_solvexo/storefront\\.js"
+    ],
+    "url": [
+      "^https?://[^/]+\\.solvexo\\.store(?:/|$)"
+    ],
+    "saas": true,
+    "pricing": [
+      "low",
+      "recurring"
+    ],
+    "website": "https://www.solvexo.store",
+    "icon": "Solvexo.png"
+  },
   "Solvvy": {
     "cats": [
       52
@@ -10069,6 +10266,16 @@
     },
     "saas": true,
     "website": "https://sendsonar.com"
+  },
+  "Sonares": {
+    "cats": [
+      5
+    ],
+    "html": [
+      "<iframe [^>]*src=[^>]*content\\.sonares\\.org/[^\"/]+"
+    ],
+    "icon": "Sonares.png",
+    "website": "https://sonares.org/"
   },
   "SonarQube": {
     "cats": [
@@ -10702,6 +10909,9 @@
     "meta": {
       "generator": "^speculation-rules ([\\d.]+)?\\;version:\\1"
     },
+    "requires": [
+      "WordPress"
+    ],
     "website": "https://wordpress.org/plugins/speculation-rules/"
   },
   "Speed Kit": {
@@ -11723,6 +11933,16 @@
       "\\.sprocket\\.bz/"
     ],
     "website": "https://www.sprocket.bz"
+  },
+  "SproutStudio": {
+    "cats": [
+      72
+    ],
+    "dom": [
+      "iframe[src*='.sproutstudio.com']"
+    ],
+    "icon": "SproutStudio.png",
+    "website": "https://getsproutstudio.com"
   },
   "Spruce": {
     "cats": [
@@ -12874,6 +13094,49 @@
     "oss": true,
     "website": "https://stenciljs.com"
   },
+  "Stencil (hellostencil.com)": {
+    "cats": [
+      51
+    ],
+    "description": "Stencil is an AI app builder that creates, hosts and publishes web apps from a plain-language description.",
+    "icon": "hellostencil.png",
+    "meta": {
+      "generator": "^Stencil \\(hellostencil\\.com\\)$"
+    },
+    "pricing": [
+      "low",
+      "freemium",
+      "recurring"
+    ],
+    "saas": true,
+    "website": "https://hellostencil.com"
+  },
+  "SterkCommerce": {
+    "cats": [
+      6,
+      1
+    ],
+    "cookies": {
+      "sterk_search_bucket": ""
+    },
+    "description": "SterkCommerce is a headless e-commerce platform and CMS (Next.js storefront with Magento or custom backends) by Sterk Commerce.",
+    "headers": {
+      "X-Powered-By": "^SterkCommerce$"
+    },
+    "icon": "SterkCommerce.png",
+    "implies": [
+      "Next.js",
+      "React"
+    ],
+    "js": {
+      "SterkCommerce.name": "^SterkCommerce$",
+      "SterkCommerce.version": "^(.+)$\\;version:\\1"
+    },
+    "meta": {
+      "generator": "^SterkCommerce(?: Cloud)?(?: ([\\d.]+))?$\\;version:\\1"
+    },
+    "website": "https://sterkcommerce.com"
+  },
   "Stetic Analytics": {
     "cats": [
       10
@@ -13790,6 +14053,18 @@
     "saas": true,
     "website": "https://www.strut.fit"
   },
+  "STTC by Sanitize": {
+    "cats": [
+      57
+    ],
+    "description": "STTC is an HTML-first, Bun-native static site renderer with components, images, SEO and discovery output built in.",
+    "icon": "STTC.svg",
+    "meta": {
+      "generator": "^STTC$"
+    },
+    "oss": true,
+    "website": "https://github.com/asgerkrause/sttc"
+  },
   "STUDIO": {
     "cats": [
       51
@@ -14381,7 +14656,7 @@
     ],
     "scripts": [
       "\\.supabase\\.co/",
-      "cdn\\.jsdelivr.net/npm/@supabase",
+      "cdn\\.jsdelivr\\.net/npm/@supabase",
       "unpkg\\.com/@supabase"
     ],
     "website": "https://supabase.com"
@@ -14507,6 +14782,26 @@
       "SuperformAPI.version": "^v([\\d\\.]+)\\;version:\\1"
     },
     "website": "https://superformjs.webflow.io/"
+  },
+  "SuperHosting.BG": {
+    "cats": [
+      88
+    ],
+    "description": "SuperHosting.BG is a Bulgarian web hosting provider, part of the team.blue group.",
+    "dns": {
+      "NS": [
+        "superhosting\\.bg",
+        "superdnsserver\\.net",
+        "bgdns\\.net"
+      ],
+      "SOA": [
+        "superhosting\\.bg",
+        "superdnsserver\\.net",
+        "bgdns\\.net"
+      ]
+    },
+    "icon": "SuperHosting.BG.png",
+    "website": "https://www.superhosting.bg"
   },
   "SuperHote": {
     "cats": [
@@ -14974,6 +15269,9 @@
     ],
     "description": "Upsell is a tool that boosts Shopify store profits by automating product upsells.",
     "icon": "SweetUpsell.svg",
+    "implies": [
+      "Shopify"
+    ],
     "pricing": [
       "freemium",
       "low",
@@ -15206,6 +15504,19 @@
       "swiper(?:\\.min)?\\.js"
     ],
     "website": "https://swiperjs.com"
+  },
+  "Swizzonic": {
+    "cats": [
+      88
+    ],
+    "description": "Swizzonic is a Swiss registrar/hosting provider; hosted domains use swizzonic.ch nameservers.",
+    "dns": {
+      "NS": [
+        "\\.swizzonic\\.ch"
+      ]
+    },
+    "icon": "Swizzonic.png",
+    "website": "https://swizzonic.ch"
   },
   "Swoogo": {
     "cats": [

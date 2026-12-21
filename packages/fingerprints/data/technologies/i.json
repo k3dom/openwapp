@@ -199,11 +199,27 @@
       "Icegram": "",
       "icegram_data": ""
     },
+    "requires": [
+      "WordPress"
+    ],
     "saas": true,
     "scriptSrc": [
       "/wp-content/plugins/icegram/.*main\\.min\\.js\\?ver=([\\d\\.]+)\\;version:\\1"
     ],
     "website": "https://www.icegram.com"
+  },
+  "Iceshrimp.NET": {
+    "cats": [
+      2
+    ],
+    "description": "Iceshrimp.NET is a free, open-source decentralised microblogging server written in .NET that federates over ActivityPub.",
+    "dom": [
+      "link[href*='/_content/Iceshrimp.Assets.']",
+      "link[href*='Iceshrimp.Backend.'][href$='.styles.css']"
+    ],
+    "icon": "Iceshrimp.NET.png",
+    "oss": true,
+    "website": "https://iceshrimp.net"
   },
   "iCheck": {
     "cats": [
@@ -365,6 +381,20 @@
     },
     "icon": "idCloudHost.svg",
     "website": "https://idcloudhost.com"
+  },
+  "Ideal Media": {
+    "cats": [
+      36
+    ],
+    "description": "Ideal Media is a content-recommendation advertising network (MGID family); publishers embed a site loader script from jsc.idealmedia.io.",
+    "icon": "Ideal Media.png",
+    "scriptSrc": [
+      "jsc\\.idealmedia\\.io/"
+    ],
+    "website": "https://idealmedia.io",
+    "xhr": [
+      "\\.idealmedia\\.io"
+    ]
   },
   "Ideasoft": {
     "cats": [
@@ -724,6 +754,9 @@
     "meta": {
       "generator": "^dominant-color-images ([\\d.]+)?\\;version:\\1"
     },
+    "requires": [
+      "WordPress"
+    ],
     "website": "https://wordpress.org/plugins/dominant-color-images/"
   },
   "Image Prioritizer": {
@@ -736,6 +769,9 @@
     "meta": {
       "generator": "^image-prioritizer ([\\d.]+)?\\;version:\\1"
     },
+    "requires": [
+      "WordPress"
+    ],
     "website": "https://wordpress.org/plugins/image-prioritizer/"
   },
   "Image Relay": {
@@ -2836,7 +2872,7 @@
     "saas": true,
     "website": "https://ipapi.co",
     "xhr": [
-      "ipapi\\.co/"
+      "(?:^|\\.)ipapi\\.co$"
     ]
   },
   "IPB": {
@@ -2972,7 +3008,7 @@
     ],
     "website": "https://ipinfo.io",
     "xhr": [
-      "ipinfo\\.io/"
+      "ipinfo\\.io"
     ]
   },
   "IPInfoDB": {
