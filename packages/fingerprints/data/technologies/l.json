@@ -1274,6 +1274,23 @@
     ],
     "website": "https://www.legalmonster.com"
   },
+  "Lemmy": {
+    "cats": [
+      2
+    ],
+    "cpe": "cpe:2.3:a:join-lemmy:lemmy:*:*:*:*:*:*:*:*",
+    "description": "Lemmy is a free, open-source link aggregator and discussion platform that federates with other servers over ActivityPub.",
+    "dom": [
+      "a.nav-link[href='https://join-lemmy.org/donate']"
+    ],
+    "icon": "Lemmy.svg",
+    "js": {
+      "isoData.lemmy_external_host": "",
+      "isoData.site_res.version": "^([\\d.]+)\\;version:\\1"
+    },
+    "oss": true,
+    "website": "https://join-lemmy.org"
+  },
   "Lemon Squeezy": {
     "cats": [
       41
@@ -1452,6 +1469,19 @@
       "letro\\.jp/tags"
     ],
     "website": "https://service.aainc.co.jp/product/letro/"
+  },
+  "LetsHost": {
+    "cats": [
+      88
+    ],
+    "description": "LetsHost is an Irish hosting provider; hosted domains use dnsireland.com/.ie nameservers.",
+    "dns": {
+      "NS": [
+        "dnsireland\\.(?:com|ie)"
+      ]
+    },
+    "icon": "LetsHost.png",
+    "website": "https://letshost.ie"
   },
   "Levar": {
     "cats": [
@@ -1729,6 +1759,9 @@
       "freemium",
       "low",
       "recurring"
+    ],
+    "requires": [
+      "WordPress"
     ],
     "saas": true,
     "scriptSrc": [
@@ -3760,7 +3793,7 @@
     "saas": true,
     "website": "https://www.loom.com",
     "xhr": [
-      "loom\\.com/api",
+      "(?:^|\\.)loom\\.com$",
       "luna\\.loom\\.com"
     ]
   },
@@ -4032,6 +4065,30 @@
       "\\.lovable\\.app/"
     ],
     "website": "https://lovable.dev"
+  },
+  "LovedByAI": {
+    "cats": [
+      54,
+      87
+    ],
+    "description": "LovedByAI is a WordPress plugin for AI search optimisation (generative engine optimisation) that adds structured data and tracks referral traffic from AI assistants.",
+    "dom": [
+      "script#geoguru-llm-tracking-js-before",
+      "script#geoguru-llm-tracking-js-after",
+      "style#geoguru-llm-link-styles-inline-css"
+    ],
+    "icon": "LovedByAI.png",
+    "js": {
+      "geoguru_llm_tracking.proxyUrl": "/wp-json/geoguru/v1/llm-source-event"
+    },
+    "probe": {
+      "/wp-json/geoguru/v1/reachability": "\"plugin\":\"geoguru\".*\"plugin_version\":\"([\\d.]+)\"\\;version:\\1"
+    },
+    "requires": [
+      "WordPress"
+    ],
+    "saas": true,
+    "website": "https://www.lovedby.ai"
   },
   "Lovi": {
     "cats": [
