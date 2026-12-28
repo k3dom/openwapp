@@ -602,6 +602,9 @@
     },
     "description": "Pandectes is a cloud-based data privacy compliance platform for Shopify stores, designed to support adherence to GDPR, CCPA/CPRA, VCDPA, APPI, PIPEDA, and PDPA regulations.",
     "icon": "Pandectes.svg",
+    "implies": [
+      "Shopify"
+    ],
     "js": {
       "Pandectes": "",
       "PandectesBlocker": "",
@@ -1924,6 +1927,26 @@
     "saas": true,
     "website": "https://www.pcrecruiter.net"
   },
+  "PDF Embedder": {
+    "cats": [
+      5,
+      87
+    ],
+    "description": "PDF Embedder is a WordPress plugin that embeds PDF files in posts and pages with a responsive viewer.",
+    "dom": [
+      "link[href*='/wp-content/plugins/pdf-embedder/']"
+    ],
+    "icon": "PDF Embedder.png",
+    "oss": true,
+    "requires": [
+      "WordPress"
+    ],
+    "scriptSrc": [
+      "/wp-content/plugins/pdf-embedder/",
+      "/plugins/pdf-embedder/assets/js/pdfemb\\.min\\.js\\?ver=(\\d+\\.\\d+(?:\\.\\d+)*)\\;version:\\1"
+    ],
+    "website": "https://wordpress.org/plugins/pdf-embedder/"
+  },
   "PDF.js": {
     "cats": [
       19
@@ -1943,7 +1966,7 @@
       "pdfjsLib.version": "^(.+)$\\;version:\\1"
     },
     "url": [
-      "/web/viewer\\.html?file=[^&]\\.pdf"
+      "/web/viewer\\.html\\?file=[^&]*\\.pdf"
     ],
     "website": "https://mozilla.github.io/pdf.js/"
   },
@@ -2520,6 +2543,9 @@
     "meta": {
       "generator": "^performant-translations ([\\d.]+)?\\;version:\\1"
     },
+    "requires": [
+      "WordPress"
+    ],
     "website": "https://wordpress.org/plugins/performant-translations/"
   },
   "PerimeterX": {
@@ -3648,6 +3674,19 @@
       "\\.cookie\\.pii\\.ai/"
     ],
     "website": "https://pii.ai"
+  },
+  "PieFed": {
+    "cats": [
+      2
+    ],
+    "description": "PieFed is a free, open-source link aggregator and discussion forum that federates with Lemmy and other servers over ActivityPub.",
+    "dom": [
+      "a[href^='https://join.piefed.social']",
+      "link[href*='/static/images/piefed_logo_icon']"
+    ],
+    "icon": "PieFed.png",
+    "oss": true,
+    "website": "https://join.piefed.social"
   },
   "Piggy": {
     "cats": [
@@ -7027,6 +7066,9 @@
     ],
     "description": "Pretty Damn Quick is a Shopify app for eCommerce brands to deliver personalized checkout experiences.",
     "icon": "PrettyDamnQuick.png",
+    "implies": [
+      "Shopify"
+    ],
     "js": {
       "initPDQscript": ""
     },
@@ -7093,6 +7135,9 @@
     "pricing": [
       "low",
       "recurring"
+    ],
+    "requires": [
+      "WooCommerce"
     ],
     "saas": true,
     "website": "https://woocommerce.com/products/price-by-country"
@@ -7427,6 +7472,22 @@
       "\\.privasee\\.io/"
     ],
     "website": "https://www.privasee.io"
+  },
+  "PrivateBin": {
+    "cats": [
+      19
+    ],
+    "cpe": "cpe:2.3:a:privatebin:privatebin:*:*:*:*:*:*:*:*",
+    "description": "PrivateBin is a free, open-source pastebin in which the server has zero knowledge of the pasted data, which is encrypted and decrypted in the browser.",
+    "dom": [
+      "a[href*='github.com/PrivateBin/PrivateBin']"
+    ],
+    "icon": "PrivateBin.svg",
+    "oss": true,
+    "scriptSrc": [
+      "js/privatebin\\.js\\?([\\d.]+)\\;version:\\1"
+    ],
+    "website": "https://privatebin.info"
   },
   "Prive": {
     "cats": [
@@ -8660,14 +8721,19 @@
     ],
     "description": "PublishPress Blocks is a Gutenberg Blocks page builder plugin that adds extra functionality to the WordPress Block Editor.",
     "dom": {
-      "link[href*='/wp-content/plugins/advanced-gutenberg/assets/css/blocks.css?ver=([\\d\\.]+))?\\;version:\\1']": {
-        "exists": ""
+      "link[href*='/wp-content/plugins/advanced-gutenberg/']": {
+        "attributes": {
+          "href": "/wp-content/plugins/advanced-gutenberg/(?:.+\\?ver=([\\d.]+))?\\;version:\\1"
+        }
       }
     },
     "html": [
       "<div[^>]+class=[\"']wp-block-advgb-*"
     ],
     "icon": "publishpress-blocks.png",
+    "requires": [
+      "WordPress"
+    ],
     "website": "https://publishpress.com/blocks/"
   },
   "Publishrr": {

@@ -49,6 +49,24 @@
     ],
     "website": "https://vaadin.com"
   },
+  "vaaling": {
+    "cats": [
+      75
+    ],
+    "description": "vaaling is a German email hosting and domain provider.",
+    "dns": {
+      "MX": [
+        "mail\\.vaaling\\.de"
+      ]
+    },
+    "icon": "vaaling.svg",
+    "saas": true,
+    "pricing": [
+      "recurring",
+      "low"
+    ],
+    "website": "https://vaaling.de"
+  },
   "Vacation Labs": {
     "cats": [
       93
@@ -86,6 +104,18 @@
     ],
     "website": "https://www.vagaro.com/pro/schedulicity"
   },
+  "Valorsic Studio": {
+    "cats": [
+      59
+    ],
+    "dom": {
+      "[data-valorsic-studio]": {
+        "exists": ""
+      }
+    },
+    "icon": "Valorsic Studio.png",
+    "website": "https://valorsic.studio"
+  },
   "Valuad": {
     "cats": [
       36
@@ -120,6 +150,27 @@
       "\\.valuecommerce\\.com"
     ],
     "website": "https://www.valuecommerce.co.jp"
+  },
+  "VanChat AI Agent": {
+    "cats": [
+      52
+    ],
+    "description": "VanChat is an AI shopping chatbot for Shopify; stores embed its widget from vanchat.app and expose vanchat_* globals.",
+    "dom": [
+      "#vanchat-root"
+    ],
+    "icon": "VanChat AI Agent.png",
+    "js": {
+      "vanchat_app_config": "",
+      "vanchat_api_url": ""
+    },
+    "scriptSrc": [
+      "vanchat"
+    ],
+    "website": "https://vanchat.io",
+    "xhr": [
+      "\\.vanchat\\.app"
+    ]
   },
   "Vanco Payment Solutions": {
     "cats": [
@@ -1553,6 +1604,17 @@
       "Shopify"
     ],
     "website": "https://apps.shopify.com/videogreet-gift-messages"
+  },
+  "Videobot": {
+    "cats": [
+      52
+    ],
+    "icon": "Videobot.png",
+    "scripts": [
+      "video-bot-iframe\\.vercel\\.app/video-bot\\.js",
+      "videobot\\.com/embed/videobot\\.mjs"
+    ],
+    "website": "https://www.videobot.com"
   },
   "VideoJS": {
     "cats": [
@@ -3099,7 +3161,7 @@
       "div[class*='Vue-Toastification__container']"
     ],
     "html": [
-      "<(?!svg)[^>]+\\sdata-v(?:ue)?-"
+      "<(?:[^s<>]|s[^v<>]|sv[^g<>])[^<>]*\\sdata-v(?:ue)?-|<(?:s|sv)\\sdata-v(?:ue)?-"
     ],
     "icon": "vue.svg",
     "js": {
